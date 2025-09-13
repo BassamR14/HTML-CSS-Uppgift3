@@ -1,0 +1,28 @@
+h1, h2, figcaption {
+    text-align: center;
+}
+
+aside{
+    float: right;
+    /* To position the image on the right + let text wrap around it. */
+}
+
+blockquote{
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+}
+
+
+table, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    /* border collapse used so that I dont get double borders */
+}
+
+th,td {
+    padding: 5px;
+    text-align: center;
+}
